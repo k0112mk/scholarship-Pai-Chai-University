@@ -1,0 +1,49 @@
+{
+  "source": "pcu",
+  "post_id": "1947987887",
+  "title": "[한국장학재단] 2027-1학기 국가장학금 1차 신청 안내(11.24.~1.7.) ★라구간(9구간) 수혜가능★",
+  "posted_at": "2026-11-18",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1947987887?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": true,
+  "inputs": [
+    {
+      "name": "본문",
+      "as": "text"
+    },
+    {
+      "name": "i8746f5c1b1774dc7b36ec8df4e963f531.png",
+      "as": "file"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-29T15:15:36+00:00",
+  "is_application_notice": true,
+  "scholarships": [
+    {
+      "name": "2027-1학기 국가장학금 1차",
+      "organizer": "한국장학재단",
+      "apply_start": "2026-11-24",
+      "apply_end": "2027-01-07",
+      "apply_url": "http://www.kosaf.go.kr",
+      "amount": null,
+      "documents": [
+        "서류제출(대상자에 한함)",
+        "가구원 동의"
+      ],
+      "requirements": {
+        "grades": null,
+        "min_gpa": 2.75,
+        "gpa_scale": 4.5,
+        "max_income_level": 9,
+        "departments": null,
+        "enrollment": "재학생, 신입생, 복학생, 편입생, 재입학생 등",
+        "residence": null,
+        "free_text": "직전학기 12학점 이상 이수"
+      },
+      "evidence": "2. 신청기간 : 2026. 11. 24.(화) 09:00 ~ 2027. 1. 7.(목) 18:00",
+      "confidence": 1.0,
+      "status": "정상",
+      "issues": []
+    }
+  ]
+}

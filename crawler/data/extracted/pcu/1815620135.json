@@ -1,0 +1,30 @@
+{
+  "source": "pcu",
+  "post_id": "1815620135",
+  "title": "2026학년도 2학기 근로장학사업별 9월 출근부 제출 안내",
+  "posted_at": "2026-09-29",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1815620135?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": false,
+  "inputs": [
+    {
+      "name": "본문",
+      "as": "text"
+    },
+    {
+      "name": "17b23f35d6da74a9d83f8d1fc29ee30c71.jpg",
+      "as": "file"
+    },
+    {
+      "name": "29e500f2291e14bd684b5b52aac00c4171.jpg",
+      "as": "file"
+    },
+    {
+      "name": "3507e47b89b7c4697a71e2031af8284fb1.jpg",
+      "as": "file"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-29T15:15:07+00:00",
+  "is_application_notice": false,
+  "scholarships": []
+}

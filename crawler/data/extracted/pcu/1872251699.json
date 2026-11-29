@@ -1,0 +1,65 @@
+{
+  "source": "pcu",
+  "post_id": "1872251699",
+  "title": "[한국장학재단] 2026년 2학기 푸른등대 기부장학금(2차) 신규장학생 선발 안내",
+  "posted_at": "2026-10-22",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1872251699?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": false,
+  "inputs": [
+    {
+      "name": "i213cc78113c44f5d86f79c7d125c73d81.png",
+      "as": "file"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-29T15:15:09+00:00",
+  "is_application_notice": true,
+  "scholarships": [
+    {
+      "name": "푸른등대 기부장학금(2차) - KOSAF기부펀드 일상회복",
+      "organizer": "한국장학재단",
+      "apply_start": "2026-10-22",
+      "apply_end": "2026-11-12",
+      "apply_url": "www.kosaf.go.kr",
+      "amount": "1인 당 생활비 장학금 200만 원",
+      "documents": [],
+      "requirements": {
+        "grades": null,
+        "min_gpa": null,
+        "gpa_scale": null,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "대한민국 국적의 국내 대학교 재학생",
+        "residence": null,
+        "free_text": "2023년 이후 고립·은둔 프로그램 수료자"
+      },
+      "evidence": "2026. 10. 22.(목) 9시 ~ 11. 12.(목) 18시",
+      "confidence": 0.95,
+      "status": "정상",
+      "issues": []
+    },
+    {
+      "name": "푸른등대 기부장학금(2차) - KOSAF기부펀드 지역 1차 산업",
+      "organizer": "한국장학재단",
+      "apply_start": "2026-10-22",
+      "apply_end": "2026-11-12",
+      "apply_url": "www.kosaf.go.kr",
+      "amount": "1인 당 생활비 장학금 200만 원",
+      "documents": [],
+      "requirements": {
+        "grades": null,
+        "min_gpa": null,
+        "gpa_scale": null,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "대한민국 국적의 국내 대학교 재학생",
+        "residence": null,
+        "free_text": "지방 소재 대학교 재학생, 농업, 수산업, 축산업, 산림업 관련 학과 전공자"
+      },
+      "evidence": "2026. 10. 22.(목) 9시 ~ 11. 12.(목) 18시",
+      "confidence": 0.95,
+      "status": "정상",
+      "issues": []
+    }
+  ]
+}

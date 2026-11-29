@@ -1,0 +1,18 @@
+{
+  "source": "pcu",
+  "post_id": "1907276843",
+  "title": "[한국장학재단] 학자금 중복지원 방지 사업",
+  "posted_at": "2026-11-03",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1907276843?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": false,
+  "inputs": [
+    {
+      "name": "ica842c28701249d092aea4cb31eb62a61.png",
+      "as": "file"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-29T15:15:33+00:00",
+  "is_application_notice": false,
+  "scholarships": []
+}
