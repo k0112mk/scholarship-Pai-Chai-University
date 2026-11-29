@@ -1,0 +1,59 @@
+{
+  "source": "pcu",
+  "post_id": "1888285937",
+  "title": "[강화군] 2026년도 하반기 강화군 대학생 등록금 지원사업 안내",
+  "posted_at": "2026-10-27",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1888285937?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": false,
+  "inputs": [
+    {
+      "name": "공고문(2026년 하반기 강화군 대학생 등록금 지원사업).hwp",
+      "as": "text"
+    },
+    {
+      "name": "배너용 URL 주소.txt",
+      "as": "건너뜀: 지원하지 않는 형식 .txt"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-28T15:46:18+00:00",
+  "is_application_notice": true,
+  "scholarships": [
+    {
+      "name": "2026년도 하반기 강화군 대학생 등록금 지원 사업",
+      "organizer": "강화군",
+      "apply_start": "2026-10-26",
+      "apply_end": "2026-11-09",
+      "apply_url": null,
+      "amount": "학기별 최대 100만원(연 200만원 한도)",
+      "documents": [
+        "강화군 대학생 등록금 지원신청서",
+        "본인 주민등록 초본",
+        "보호자 주민등록 초본",
+        "가족관계증명서(상세)",
+        "성적증명서",
+        "대학교 재학증명서",
+        "등록금 납입증명서",
+        "국가장학금 신청증명서",
+        "국가장학금 미신청 사유서",
+        "학자금 지원구간 통지서",
+        "등록금 지급(미지급) 확인서",
+        "학생 또는 보호자 통장 사본"
+      ],
+      "requirements": {
+        "grades": null,
+        "min_gpa": 60.0,
+        "gpa_scale": null,
+        "max_income_level": 8,
+        "departments": null,
+        "enrollment": "재학생(신입생, 편입생, 재입학생 포함)",
+        "residence": "강화군 출신 만30세 미만 대학생으로 공고일 기준 3년 이상 계속하여 강화군에 주민등록이 되어 있거나, 강화군 내 중학교 또는 고등학교 3년 재학 후 졸업한 사람",
+        "free_text": "만 30세 미만 대학생(1997년 1월 1일 이후 출생자)"
+      },
+      "evidence": "접수기간 : 2026. 10. 26.(월) ~ 11. 9.(월) 18:00",
+      "confidence": 1.0,
+      "status": "정상",
+      "issues": []
+    }
+  ]
+}

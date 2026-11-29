@@ -1,0 +1,112 @@
+{
+  "source": "pcu",
+  "post_id": "1926154031",
+  "title": "배재장학재단 2026학년도 하반기 장학생 선발 요강",
+  "posted_at": "2026-11-10",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1926154031?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": false,
+  "inputs": [
+    {
+      "name": "본문",
+      "as": "text"
+    },
+    {
+      "name": "1.배재장학재단 선발 요강 (15).hwp",
+      "as": "text"
+    },
+    {
+      "name": "2.배재장학재단 장학생 신청서 (3).hwp",
+      "as": "text"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-28T15:47:18+00:00",
+  "is_application_notice": true,
+  "scholarships": [
+    {
+      "name": "인재육성 장학생",
+      "organizer": "배재장학재단",
+      "apply_start": "2026-11-11",
+      "apply_end": "2026-11-27",
+      "apply_url": null,
+      "amount": "총 15,000,000원 (15명 선발)",
+      "documents": [
+        "성적증명서",
+        "재학증명서",
+        "주민등록등본",
+        "장학생 신청양식"
+      ],
+      "requirements": {
+        "grades": null,
+        "min_gpa": 2.75,
+        "gpa_scale": 4.5,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "재학생(대학원생 포함)",
+        "residence": null,
+        "free_text": "납부금액 100만원 이상, 신입생 동창회 가입비 납부자"
+      },
+      "evidence": "제출마감일 : 2026년 11월 11일(수) ~ 2026년 11월 27일 (금) 오후 6시까지",
+      "confidence": 0.95,
+      "status": "정상",
+      "issues": []
+    },
+    {
+      "name": "모범학생 장학생",
+      "organizer": "배재장학재단",
+      "apply_start": "2026-11-11",
+      "apply_end": "2026-11-27",
+      "apply_url": null,
+      "amount": "총 15,000,000원 (15명 선발)",
+      "documents": [
+        "성적증명서",
+        "재학증명서",
+        "주민등록등본",
+        "장학생 신청양식"
+      ],
+      "requirements": {
+        "grades": null,
+        "min_gpa": null,
+        "gpa_scale": null,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "재학생",
+        "residence": null,
+        "free_text": "납부금액 100만원 이상, 신입생 동창회 가입비 납부자"
+      },
+      "evidence": "제출마감일 : 2026년 11월 11일(수) ~ 2026년 11월 27일 (금) 오후 6시까지",
+      "confidence": 0.95,
+      "status": "정상",
+      "issues": []
+    },
+    {
+      "name": "대학생 해외연수 장학생",
+      "organizer": "배재장학재단",
+      "apply_start": "2026-11-11",
+      "apply_end": "2026-11-27",
+      "apply_url": null,
+      "amount": "총 15,000,000원 (15명 선발)",
+      "documents": [
+        "성적증명서",
+        "재학증명서",
+        "주민등록등본",
+        "장학생 신청양식",
+        "공인 어학능력 성적 증명서"
+      ],
+      "requirements": {
+        "grades": null,
+        "min_gpa": null,
+        "gpa_scale": null,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "2년 이상 재학 중인 학생",
+        "residence": null,
+        "free_text": "납부금액 100만원 이상, 신입생 동창회 가입비 납부자, 백분율 환산점수 평균 90점 이상"
+      },
+      "evidence": "제출마감일 : 2026년 11월 11일(수) ~ 2026년 11월 27일 (금) 오후 6시까지",
+      "confidence": 0.95,
+      "status": "정상",
+      "issues": []
+    }
+  ]
+}

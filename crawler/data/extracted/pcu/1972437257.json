@@ -1,0 +1,56 @@
+{
+  "source": "pcu",
+  "post_id": "1972437257",
+  "title": "[한국농어촌희망재단] 2027-1학기 농림축산식품부 청년창업농장학생 선발 안내",
+  "posted_at": "2026-11-26",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1972437257?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": false,
+  "inputs": [
+    {
+      "name": "[붙임]2. 2027년 1학기 농림축산식품부(청년창업농장학금) 장학생 선발공고.hwp",
+      "as": "text"
+    },
+    {
+      "name": "[붙임]3. 2027년 1학기 청년창업농장학금 선발안내.pdf",
+      "as": "file"
+    },
+    {
+      "name": "[붙임]4. 2027.1학기 청년창업농장학생 선발안내 포스터.pdf",
+      "as": "file"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-28T15:52:50+00:00",
+  "is_application_notice": true,
+  "scholarships": [
+    {
+      "name": "청년창업농장학금",
+      "organizer": "한국농어촌희망재단",
+      "apply_start": "2026-12-01",
+      "apply_end": "2027-01-05",
+      "apply_url": "www.rhof.or.kr",
+      "amount": "매학기 등록금 전액 + 학업장려금 250만원",
+      "documents": [
+        "취창업 계획서",
+        "지급(신용)보험 가입 법정대리인 동의서(미성년자)"
+      ],
+      "requirements": {
+        "grades": [
+          3,
+          4
+        ],
+        "min_gpa": 70.0,
+        "gpa_scale": 100.0,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "재학생",
+        "residence": null,
+        "free_text": "대한민국 국적자, 사업 시행연도 기준 만 40세 미만, 직전학기 12학점 이상 이수"
+      },
+      "evidence": "신청기간 : 2026.12.1.(화) 10시~ 2027.1.5.(화) 17시",
+      "confidence": 1.0,
+      "status": "정상",
+      "issues": []
+    }
+  ]
+}

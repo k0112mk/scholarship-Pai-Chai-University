@@ -1,0 +1,57 @@
+{
+  "source": "pcu",
+  "post_id": "1828015397",
+  "title": "[대산농촌재단] 2027 대산농촌재단 장학생 선발 안내",
+  "posted_at": "2026-10-02",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1828015397?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": false,
+  "inputs": [
+    {
+      "name": "[붙임1] 2027 대산장학생 선발 공지.jpg",
+      "as": "file"
+    },
+    {
+      "name": "[붙임2] 2027 대산장학생 선발요강.pdf",
+      "as": "file"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-28T15:45:08+00:00",
+  "is_application_notice": true,
+  "scholarships": [
+    {
+      "name": "2027 대산농업리더장학생",
+      "organizer": "대산농촌재단",
+      "apply_start": null,
+      "apply_end": "2026-11-11",
+      "apply_url": "www.dsa.or.kr",
+      "amount": "등록금 전액(4학기 범위 내에서 졸업 시까지)",
+      "documents": [
+        "대산농업리더장학생 지원서",
+        "재학증명서",
+        "성적증명서",
+        "가족관계증명서",
+        "영농현황 자료",
+        "영농교육 수료증명서"
+      ],
+      "requirements": {
+        "grades": [
+          2,
+          3,
+          4
+        ],
+        "min_gpa": 3.5,
+        "gpa_scale": 4.5,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "국내 4년제 대학 2학년 2학기 이상 재학생",
+        "residence": null,
+        "free_text": "졸업 후 농업계에 종사하며 농업리더로 성장하겠다는 투철한 의지와 실천 계획을 세운 학생, 영농기반이 있는 영농희망자 및 농학계열 재학생 우대"
+      },
+      "evidence": "제출기한 2026. 11. 11.(수)",
+      "confidence": 1.0,
+      "status": "정상",
+      "issues": []
+    }
+  ]
+}

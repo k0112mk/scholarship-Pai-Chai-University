@@ -1,0 +1,50 @@
+{
+  "source": "pcu",
+  "post_id": "1954356095",
+  "title": "[한국장학재단] 2027-1학기 국가근로장학금 신청 안내 (26.11.24 ~ 27.01.07)",
+  "posted_at": "2026-11-19",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1954356095?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": true,
+  "inputs": [
+    {
+      "name": "본문",
+      "as": "text"
+    },
+    {
+      "name": "2027년 1학기 1차 국가근로장학금 학생신청 방법(홈페이지).pdf",
+      "as": "file"
+    },
+    {
+      "name": "2027년 1학기 1차 국가근로장학금 학생신청 방법(모바일앱).pdf",
+      "as": "file"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-28T15:47:47+00:00",
+  "is_application_notice": true,
+  "scholarships": [
+    {
+      "name": "2027-1학기 국가근로장학금",
+      "organizer": "한국장학재단",
+      "apply_start": "2026-11-24",
+      "apply_end": "2027-01-07",
+      "apply_url": "http://www.kosaf.go.kr",
+      "amount": null,
+      "documents": [],
+      "requirements": {
+        "grades": null,
+        "min_gpa": null,
+        "gpa_scale": null,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "2027-1학기 재학생",
+        "residence": null,
+        "free_text": "소속 대학이 확정된 학생만 신청 가능, 신입생과 편입생은 첫 학기 근로 참여 불가"
+      },
+      "evidence": "2. 신청기간 : 2026.11.24.(화) 09:00 ~ 2027.01.07.(목) 18:00",
+      "confidence": 1.0,
+      "status": "정상",
+      "issues": []
+    }
+  ]
+}

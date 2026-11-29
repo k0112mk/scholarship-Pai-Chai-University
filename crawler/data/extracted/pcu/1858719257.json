@@ -1,0 +1,103 @@
+{
+  "source": "pcu",
+  "post_id": "1858719257",
+  "title": "[한국지도자육성장학재단] 2027년도 신규장학생 선발 안내",
+  "posted_at": "2026-10-16",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1858719257?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": false,
+  "inputs": [
+    {
+      "name": "본문",
+      "as": "text"
+    },
+    {
+      "name": "2027년도 장학생 추천 안내문.pdf",
+      "as": "file"
+    },
+    {
+      "name": "일반장학생 선발 포스터.pdf",
+      "as": "file"
+    },
+    {
+      "name": "장학생 선발관련 FAQ.pdf",
+      "as": "file"
+    },
+    {
+      "name": "제출서류 양식.zip",
+      "as": "건너뜀: 지원하지 않는 형식 .zip"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-28T15:45:21+00:00",
+  "is_application_notice": true,
+  "scholarships": [
+    {
+      "name": "2027년도 신규장학생 (등록금 지원)",
+      "organizer": "한국지도자육성장학재단",
+      "apply_start": "2026-10-26",
+      "apply_end": "2026-11-10",
+      "apply_url": "http://www.kosffl.or.kr",
+      "amount": "등록금(수업료) 전액",
+      "documents": [
+        "장학생 지원서",
+        "지도교수 추천서",
+        "자기소개서",
+        "개인정보 수집동의서",
+        "의무사항 참여동의서",
+        "소속대학 성적증명서",
+        "대학의 공개선발 증빙서류",
+        "우대사항 증빙서류"
+      ],
+      "requirements": {
+        "grades": [
+          3
+        ],
+        "min_gpa": null,
+        "gpa_scale": null,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "재학생",
+        "residence": null,
+        "free_text": "매 정규학기 12학점 이상 이수하고, 전체학기 백분율 성적이 85점 이상인 자, 징계사실이 없는 자"
+      },
+      "evidence": "가. 제출기간 : ’26.10.26.(월) ~ ’26.11.10.(화) 도착분까지",
+      "confidence": 1.0,
+      "status": "정상",
+      "issues": []
+    },
+    {
+      "name": "2027년도 신규장학생 (학업지원금 지원)",
+      "organizer": "한국지도자육성장학재단",
+      "apply_start": "2026-10-26",
+      "apply_end": "2026-11-10",
+      "apply_url": "http://www.kosffl.or.kr",
+      "amount": "학기 당 350만원",
+      "documents": [
+        "장학생 지원서",
+        "지도교수 추천서",
+        "자기소개서",
+        "개인정보 수집동의서",
+        "의무사항 참여동의서",
+        "소속대학 성적증명서",
+        "대학의 공개선발 증빙서류",
+        "우대사항 증빙서류"
+      ],
+      "requirements": {
+        "grades": [
+          3
+        ],
+        "min_gpa": null,
+        "gpa_scale": null,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "재학생",
+        "residence": null,
+        "free_text": "매 정규학기 12학점 이상 이수하고, 전체학기 백분율 성적이 85점 이상인 자, 징계사실이 없는 자"
+      },
+      "evidence": "가. 제출기간 : ’26.10.26.(월) ~ ’26.11.10.(화) 도착분까지",
+      "confidence": 1.0,
+      "status": "정상",
+      "issues": []
+    }
+  ]
+}

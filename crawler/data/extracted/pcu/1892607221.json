@@ -1,0 +1,50 @@
+{
+  "source": "pcu",
+  "post_id": "1892607221",
+  "title": "[통영시] 2026년도 통영시 저소득 대학생 장학금 지원대상자 선발 공고",
+  "posted_at": "2026-10-28",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1892607221?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": false,
+  "inputs": [
+    {
+      "name": "2026년 통영시 저소득 대학생 장학금 지원대상자 선발 공고.hwp",
+      "as": "text"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-28T15:46:28+00:00",
+  "is_application_notice": true,
+  "scholarships": [
+    {
+      "name": "2026년 통영시 저소득 대학생 장학금",
+      "organizer": "통영시",
+      "apply_start": "2026-11-02",
+      "apply_end": "2026-11-23",
+      "apply_url": null,
+      "amount": "1인당 상한액 100만 원",
+      "documents": [
+        "장학금 지급신청서",
+        "기초생활수급자 또는 차상위계층 증명서",
+        "재학증명서",
+        "성적증명서",
+        "생활기록부",
+        "주민등록초본",
+        "통장사본"
+      ],
+      "requirements": {
+        "grades": null,
+        "min_gpa": null,
+        "gpa_scale": null,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "재학생",
+        "residence": "공고일 현재 주민등록상 6년 이상 통영시에 주소를 두고, 통영시 관내 학교를 6년 이상 다닌 자",
+        "free_text": "기초생활수급자 및 차상위 계층, 학업성적 평균 C학점 이상(2026년 1학기 성적 기준), 관내 고등학교 졸업자"
+      },
+      "evidence": "가. 신청기간: 2026. 11. 2.(월)~11. 23.(월)",
+      "confidence": 1.0,
+      "status": "정상",
+      "issues": []
+    }
+  ]
+}

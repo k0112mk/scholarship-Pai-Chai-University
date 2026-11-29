@@ -1,0 +1,119 @@
+{
+  "source": "pcu",
+  "post_id": "1841092967",
+  "title": "[(재)은평구민장학재단] 2026년 하반기 장학생 선발 안내",
+  "posted_at": "2026-10-12",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1841092967?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": false,
+  "inputs": [
+    {
+      "name": "【붙임】 2026. 하반기 은평구민 장학생 선발 공고_합본.pdf",
+      "as": "file"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-28T15:45:13+00:00",
+  "is_application_notice": true,
+  "scholarships": [
+    {
+      "name": "일반 장학생",
+      "organizer": "재단법인 은평구민장학재단",
+      "apply_start": "2026-10-12",
+      "apply_end": "2026-10-28",
+      "apply_url": "www.epjh.or.kr",
+      "amount": "최대 200만원(2026년 2학기 등록금)",
+      "documents": [
+        "신청서(별지1)",
+        "개인정보 수집·이용·제공 및 조회 동의서(별지4)",
+        "주민등록초본",
+        "주민등록등본",
+        "재학증명서",
+        "성적증명서",
+        "학자금 지원구간 통지서",
+        "등록금 납부 입증 서류",
+        "장학금 수혜 증명서",
+        "가점 대상 서류",
+        "통장 사본"
+      ],
+      "requirements": {
+        "grades": null,
+        "min_gpa": 3.0,
+        "gpa_scale": 4.5,
+        "max_income_level": 8,
+        "departments": null,
+        "enrollment": "2026년 2학기 재학 중인 대학생",
+        "residence": "공고일 현재 주민등록 기준 은평구 2년 이상 계속 거주",
+        "free_text": "학업 사유로 타 지역 거주 시 예외"
+      },
+      "evidence": "신청 기간 : 2026년 10월 12일(월) ~ 10월 28일(수) 18:00까지",
+      "confidence": 1.0,
+      "status": "정상",
+      "issues": []
+    },
+    {
+      "name": "특기 장학생",
+      "organizer": "재단법인 은평구민장학재단",
+      "apply_start": "2026-10-12",
+      "apply_end": "2026-10-28",
+      "apply_url": "www.epjh.or.kr",
+      "amount": "초등학생 30만원, 중학생 40만원, 고등학생 50만원",
+      "documents": [
+        "신청서(별지2)",
+        "개인정보 수집·이용·제공 및 조회 동의서(별지4)",
+        "주민등록초본",
+        "주민등록등본",
+        "개인 상장 사본",
+        "기타 입상 증빙 서류",
+        "건강보험료 납부 확인서",
+        "건강보험자격득실 확인서",
+        "기타 소득증빙 서류",
+        "가점 대상 서류",
+        "통장 사본"
+      ],
+      "requirements": {
+        "grades": null,
+        "min_gpa": null,
+        "gpa_scale": null,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "초·중·고등학생",
+        "residence": "공고일 현재 주민등록 기준 은평구 2년 이상 계속 거주",
+        "free_text": "2026년 기준 중위소득 180% 이하"
+      },
+      "evidence": "신청 기간 : 2026년 10월 12일(월) ~ 10월 28일(수) 18:00까지",
+      "confidence": 1.0,
+      "status": "정상",
+      "issues": []
+    },
+    {
+      "name": "나비 장학생",
+      "organizer": "재단법인 은평구민장학재단",
+      "apply_start": "2026-10-12",
+      "apply_end": "2026-10-28",
+      "apply_url": "www.epjh.or.kr",
+      "amount": "1인 100,000원",
+      "documents": [
+        "신청서(별지3)",
+        "개인정보 수집·이용·제공 및 조회 동의서(별지4)",
+        "주민등록초본",
+        "재학증명서",
+        "자격증 증명서",
+        "통장 사본"
+      ],
+      "requirements": {
+        "grades": null,
+        "min_gpa": null,
+        "gpa_scale": null,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "특성화고등학교 재학 중인 고등학생",
+        "residence": "공고일 현재 주민등록 기준 은평구 2년 이상 계속 거주",
+        "free_text": "자격증 3개 이상 취득자(취득기간: 2025. 9. 1 ~ 2026. 8. 31)"
+      },
+      "evidence": "신청 기간 : 2026년 10월 12일(월) ~ 10월 28일(수) 18:00까지",
+      "confidence": 1.0,
+      "status": "정상",
+      "issues": []
+    }
+  ]
+}

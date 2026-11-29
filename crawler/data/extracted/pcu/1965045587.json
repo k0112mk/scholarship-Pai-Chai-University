@@ -1,0 +1,46 @@
+{
+  "source": "pcu",
+  "post_id": "1965045587",
+  "title": "2026-2학기 국가근로장학금 장학생 추가 선발(3차) 신청 안내",
+  "posted_at": "2026-11-24",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1965045587?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": false,
+  "inputs": [
+    {
+      "name": "본문",
+      "as": "text"
+    },
+    {
+      "name": "2026-2학기 국가근로장학생 3차 추가선발 대상 근로지.pdf",
+      "as": "file"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-28T15:52:23+00:00",
+  "is_application_notice": true,
+  "scholarships": [
+    {
+      "name": "2026-2학기 국가근로장학금 3차 추가 선발",
+      "organizer": "한국장학재단",
+      "apply_start": "2026-11-24",
+      "apply_end": "2026-11-25",
+      "apply_url": "https://forms.gle/78tCcycGF8tiZN3QA",
+      "amount": "교내시급 10,320원, 교외시급 12,790원",
+      "documents": [],
+      "requirements": {
+        "grades": null,
+        "min_gpa": 1.91,
+        "gpa_scale": 4.5,
+        "max_income_level": 9,
+        "departments": null,
+        "enrollment": "정규학기 등록자",
+        "residence": null,
+        "free_text": "2026-2학기 국가근로장학사업 1차 신청자, 배재대학교 장학금 지급 규정에 결격사유가 없는자"
+      },
+      "evidence": "5. 3차 추가 선발 신청 기간: 2026.11.24.(화) ~ 2026.11.25.(수) 22:00",
+      "confidence": 0.95,
+      "status": "정상",
+      "issues": []
+    }
+  ]
+}

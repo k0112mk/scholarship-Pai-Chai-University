@@ -1,0 +1,31 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+!.env.example
+dist/
+data/raw/
+crawler/data/raw/
+crawler/data/debug/
+app/android/app/build/
+app/android/build/
+app/android/.gradle/
+app/android/local.properties
+app/android/capacitor-cordova-android-plugins/build/
+*.log
+/app/*.zip
+
+# Flutter 판 (app_flutter/)
+app_flutter/build/
+app_flutter/.dart_tool/
+app_flutter/.flutter-plugins-dependencies
+app_flutter/android/.gradle/
+app_flutter/android/.kotlin/
+app_flutter/android/local.properties
+app_flutter/android/app/.cxx/
+app_flutter/*.iml
+# 폰이 직접 수집하는 개인용 빌드의 Gemini 키 (절대 커밋하지 않음)
+app_flutter/secrets.json

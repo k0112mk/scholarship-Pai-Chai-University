@@ -1,0 +1,61 @@
+{
+  "source": "pcu",
+  "post_id": "1859515283",
+  "title": "[(재)거창군장학회] 2026년도 2학기 거창군 지역출신 대학생 등록금 지원사업 공고",
+  "posted_at": "2026-10-16",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1859515283?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": false,
+  "inputs": [
+    {
+      "name": "공고문_2026년 2학기 거창군 지역출신 대학생 등록금 지원사업.pdf",
+      "as": "file"
+    },
+    {
+      "name": "2026년 2학기 거창군 지역출신 대학생 등록금 지원사업.jpg",
+      "as": "file"
+    },
+    {
+      "name": "신청서 서식.hwp",
+      "as": "text"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-11-28T15:45:33+00:00",
+  "is_application_notice": true,
+  "scholarships": [
+    {
+      "name": "2026년 2학기 거창군 지역출신 대학생 등록금 지원사업",
+      "organizer": "(재)거창군장학회",
+      "apply_start": "2026-10-16",
+      "apply_end": "2026-11-16",
+      "apply_url": null,
+      "amount": "학기당 본인부담 등록금 최대 100만 원 한도",
+      "documents": [
+        "지역출신 대학생 등록금 지원신청서",
+        "등록금 지급(미지급) 확인서",
+        "한국장학재단 신청증명서",
+        "학자금 지원 구간 통지서",
+        "대학교 성적증명서",
+        "통장 사본",
+        "가족관계증명서",
+        "주민등록초본(대학생)",
+        "주민등록초본(가족 중 1명)",
+        "거창군 관내 중학교 또는 고등학교 생활기록부 첫 장"
+      ],
+      "requirements": {
+        "grades": null,
+        "min_gpa": 2.5,
+        "gpa_scale": 4.5,
+        "max_income_level": null,
+        "departments": null,
+        "enrollment": "재학생",
+        "residence": "공고일 기준 본인 또는 가족이 3년 이상 거창군 거주 또는 관내 중·고교 졸업",
+        "free_text": "만 30세 미만, 2026년 2학기 한국장학재단 국가장학금 신청자, 직전 학기 12학점 이상 이수"
+      },
+      "evidence": "접수기간 : 2026. 10. 16.(금) ~ 11. 16.(월) 09:00~18:00(업무시간 중)",
+      "confidence": 1.0,
+      "status": "정상",
+      "issues": []
+    }
+  ]
+}
