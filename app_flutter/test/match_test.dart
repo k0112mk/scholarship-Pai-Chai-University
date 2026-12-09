@@ -58,8 +58,17 @@ void main() {
     expect(v(const Requirements(minGpa: 3.5, gpaScale: 4.5), (p) => p.copyWith(gpa: 3.4, gpaScale: 4.3)), '충족');
     expect(v(const Requirements(minGpa: 3.5, gpaScale: 4.5), (p) => p.copyWith(gpa: 3.3, gpaScale: 4.3)), '미달');
     expect(v(const Requirements(minGpa: 3.6, gpaScale: 4.5)), '충족'); // 같으면 통과
-    expect(v(const Requirements(minGpa: 70, gpaScale: 100)), '확인 필요'); // 백분율은 비교하지 않음
-    expect(v(const Requirements(minGpa: 60)), '확인 필요');
+    // 공고 만점이 무엇이든 환산: 3.6/4.5 × 100 = 80점
+    expect(v(const Requirements(minGpa: 70, gpaScale: 100)), '충족');
+    expect(v(const Requirements(minGpa: 85, gpaScale: 100)), '미달');
+    expect(v(const Requirements(minGpa: 70, gpaScale: 100), (p) => p.copyWith(gpa: null)), '확인 필요');
+    expect(v(const Requirements(minGpa: 3.5, gpaScale: 4.3)), '미달'); // 3.6/4.5×4.3 = 3.44
+    // 만점이 없으면 5 이하는 4.5, 5 초과는 100 만점
+    expect(v(const Requirements(minGpa: 60)), '충족');
+    expect(v(const Requirements(minGpa: 85)), '미달');
+    // 환산이 애매하면 확인 필요
+    expect(v(const Requirements(minGpa: 80, gpaScale: 4.5)), '확인 필요');
+    expect(v(const Requirements(minGpa: 4.8)), '확인 필요');
   });
 
   test('5. 소득: 선택 안 했으면 확인 필요, 넘으면 미달', () {

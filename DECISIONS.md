@@ -86,3 +86,7 @@ CLAUDE.md 규칙 1~8을 따르되, "애매하면 확인 필요" 원칙에 맞게
   - Gemini는 REST(`generateContent`, `responseJsonSchema`)로 부른다. 스키마는 Python `Extraction.model_json_schema()` 결과를 그대로 `lib/collector/schema.dart`에 옮겼다.
   - 폰에서는 삭제 표시(`deleted`)를 만들지 않는다. 목록에서 사라진 항목의 알림은 예약 맞추기(reconcile)가 바로 취소한다.
 - **Flutter 판 기본을 서버판으로 되돌림 (사용자 요청, 2026-11-29)**: 서버 하나가 수집해 모두가 나눠 쓰면 학교 사이트 부하가 적고 Gemini 키도 하나면 된다. 서버는 이 PC가 아니라 GitHub Actions + Pages — 이 PC에서는 학교 사이트 연결이 막혀 있고(No route to host), 24시간 켜 두기·포트 개방·HTTPS 인증서가 필요해서다. 갱신 일정은 하루 4번 그대로(사용자). 폰 직접 수집(개인용 빌드)은 선택지로 남겼다. `app_flutter/build_apk.sh`가 git 원격에서 Pages 주소를 만들어 키 없이 빌드한다.
+
+## 학점 환산·신청 주소 정리 (2026-12-10)
+- **학점은 공고 만점이 무엇이든 환산해 비교**: "학생 학점 / 학생 만점 × 공고 만점". 전에는 100점 만점 기준을 "비교 불가 → 확인 필요"로만 두었다. 만점이 없으면 min_gpa ≤ 5는 4.5 만점, 5 초과는 100점 만점으로 본다. 만점이 0 이하이거나 최소 학점이 만점보다 크면(추출 오류 가능) 미달이 아니라 확인 필요. React(`match.ts`)와 Flutter(`match.dart`) 둘 다 같게.
+- **apply_url 정리는 build.py에서**: "[텍스트](주소)"는 주소만, 스킴이 없으면 `https://`를 붙인다. 공백이 있거나 점이 없어 주소로 보이지 않으면 null로 둬서 앱이 원문 공지를 열게 한다(엉뚱한 주소로 보내는 것보다 낫다). 추출 지시문에도 "apply_url은 주소만" 규칙을 추가했다.

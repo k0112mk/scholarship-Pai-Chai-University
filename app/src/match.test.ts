@@ -52,8 +52,60 @@ describe("판정 규칙", () => {
     expect(v({ min_gpa: 3.5, gpa_scale: 4.5 }, { gpa: 3.4, gpaScale: 4.3 })).toBe("충족")
     expect(v({ min_gpa: 3.5, gpa_scale: 4.5 }, { gpa: 3.3, gpaScale: 4.3 })).toBe("미달")
     expect(v({ min_gpa: 3.6, gpa_scale: 4.5 })).toBe("충족") // 같으면 통과
-    expect(v({ min_gpa: 70, gpa_scale: 100 })).toBe("확인 필요") // 백분율은 비교하지 않음
-    expect(v({ min_gpa: 60 })).toBe("확인 필요")
+  })
+
+  it("4-1. 학점: 공고 만점이 무엇이든(100점 등) 학생 학점/학생 만점×공고 만점으로 환산", () => {
+    // 3.6/4.5 × 100 = 80점
+    expect(v({ min_gpa: 70, gpa_scale: 100 })).toBe("충족")
+    expect(v({ min_gpa: 80, gpa_scale: 100 })).toBe("충족") // 같으면 통과
+    expect(v({ min_gpa: 85, gpa_scale: 100 })).toBe("미달")
+    expect(v({ min_gpa: 85, gpa_scale: 100 }, { gpa: 3.66, gpaScale: 4.3 })).toBe("충족") // 3.66/4.3×100 = 85.1
+    expect(v({ min_gpa: 70, gpa_scale: 100 }, { gpa: null })).toBe("확인 필요")
+    // 3.6/4.5 × 4.3 = 3.44 (4.3 만점 공고)
+    expect(v({ min_gpa: 3.4, gpa_scale: 4.3 })).toBe("충족")
+    expect(v({ min_gpa: 3.5, gpa_scale: 4.3 })).toBe("미달")
+  })
+
+  it("4-2. 학점: 만점이 없으면 5 이하는 4.5 만점, 5 초과는 100점 만점으로 본다", () => {
+    expect(v({ min_gpa: 3.5 })).toBe("충족")
+    expect(v({ min_gpa: 3.7 })).toBe("미달")
+    expect(v({ min_gpa: 60 })).toBe("충족") // 80점 ≥ 60점
+    expect(v({ min_gpa: 85 })).toBe("미달")
+  })
+
+  it("4-3. 학점: 환산이 애매하면 미달이 아니라 확인 필요", () => {
+    expect(v({ min_gpa: 80, gpa_scale: 4.5 })).toBe("확인 필요") // 최소 학점이 만점보다 큼
+    expect(v({ min_gpa: 3.0, gpa_scale: 0 })).toBe("확인 필요") // 만점이 0
+    expect(v({ min_gpa: 4.8 })).toBe("확인 필요") // 만점 없음 + 4.5 초과 5 이하
+  })
+
+  it("실제 공고: 청년창업농장학금(data/extracted/pcu/1972437257.json) — 3학년, 3.8/4.5는 미달이 아니다", () => {
+    // 추출 결과 그대로 (min_gpa 70, gpa_scale 100). 3.8/4.5×100 = 84.4점 ≥ 70점
+    const real = post(
+      {
+        grades: [3, 4],
+        min_gpa: 70,
+        gpa_scale: 100,
+        max_income_level: null,
+        departments: null,
+        enrollment: "재학생",
+        residence: null,
+        free_text: "대한민국 국적자, 사업 시행연도 기준 만 40세 미만, 직전학기 12학점 이상 이수",
+      },
+      {
+        name: "청년창업농장학금",
+        organizer: "한국농어촌희망재단",
+        apply_start: "2026-12-01",
+        apply_end: "2027-01-05",
+        apply_url: "https://www.rhof.or.kr",
+      },
+    )
+    const student = { ...me, grade: 3, gpa: 3.8, gpaScale: 4.5 as const, incomeLevel: null, enrollment: "재학" as const }
+    const r = evaluate(real, student)
+    expect(r.verdict).not.toBe("미달")
+    expect(r.verdict).toBe("확인 필요") // free_text(국적·나이·이수 학점)는 기계가 판단할 수 없음
+    expect(r.reasons.some((x) => x.startsWith("기타 조건"))).toBe(true)
+    expect(r.reasons.some((x) => x.includes("학점 조건") || x.includes("최소 학점"))).toBe(false) // 학점은 환산으로 통과
   })
 
   it("5. 소득: 선택 안 했으면 확인 필요, 넘으면 미달", () => {

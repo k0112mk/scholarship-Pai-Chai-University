@@ -44,15 +44,16 @@ export function evaluate(post: Post, profile: Profile): MatchResult {
     else if (r === "check") checks.push(`재학 상태 조건 "${req.enrollment}" 확인이 필요해요`)
   }
 
-  // 4. 학점: 만점이 다르면 비율로 바꿔 비교한다 (3.5/4.5 ≒ 3.34/4.3).
+  // 4. 학점: 공고 만점(4.5·4.3·100 등 어떤 값이든)과 학생 만점이 다르면
+  //    "학생 학점 / 학생 만점 × 공고 만점"으로 바꿔 비교한다 (예: 3.8/4.5 → 100점 만점 84.4점).
   if (req.min_gpa != null && req.min_gpa > 0) {
-    const scale = req.gpa_scale ?? profile.gpaScale // 공고에 만점이 없으면 학생과 같은 만점으로 본다
-    // 백분율(100점 만점)·등급 같은 기준은 평점 비율과 같지 않으므로 비교하지 않는다
-    if (req.min_gpa > scale || ![4.0, 4.3, 4.5].includes(scale)) {
+    const scale = gpaScaleOf(req.min_gpa, req.gpa_scale)
+    if (scale == null) {
+      // 만점이 0·음수이거나 최소 학점이 만점보다 큰 경우: 추출이 잘못됐을 수 있어 미달로 숨기지 않는다
       checks.push(`학점 조건(${req.min_gpa})의 기준을 공고에서 확인해 주세요`)
     } else if (profile.gpa == null) {
-      checks.push(`최소 학점 ${req.min_gpa} 조건이 있어요 — 프로필에 학점을 입력하면 판정할 수 있어요`)
-    } else if (profile.gpa / profile.gpaScale + 1e-9 < req.min_gpa / scale) {
+      checks.push(`최소 학점 ${req.min_gpa}(${scale} 만점) 조건이 있어요 — 프로필에 학점을 입력하면 판정할 수 있어요`)
+    } else if (convertGpa(profile.gpa, profile.gpaScale, scale) + 1e-9 < req.min_gpa) {
       fails.push(`최소 학점이 ${req.min_gpa}(${scale} 만점)이에요`)
     }
   }
@@ -92,6 +93,23 @@ export function formatGrades(grades: number[]): string {
   const consecutive = g.every((v, i) => i === 0 || v === g[i - 1] + 1)
   if (g.length >= 2 && consecutive) return `${g[0]}~${g[g.length - 1]}학년`
   return `${g.join("·")}학년`
+}
+
+// ---------- 학점 ----------
+/**
+ * 공고의 학점 만점을 정한다. 비교할 수 없으면(애매하면) null → 호출 쪽에서 "확인 필요".
+ * - gpa_scale이 있으면 그 값 (4.5, 4.3, 100 등 무엇이든)
+ * - 없으면 min_gpa가 5 이하일 때 평점(4.5 만점), 5보다 크면 백분율(100점 만점)로 본다
+ */
+export function gpaScaleOf(minGpa: number, gpaScale: number | null | undefined): number | null {
+  const scale = gpaScale ?? (minGpa <= 5 ? 4.5 : 100)
+  if (!Number.isFinite(scale) || scale <= 0 || minGpa > scale) return null
+  return scale
+}
+
+/** 학생 학점을 공고 만점 기준으로 바꾼다: 학생 학점 / 학생 만점 × 공고 만점 */
+export function convertGpa(gpa: number, fromScale: number, toScale: number): number {
+  return fromScale === toScale ? gpa : (gpa / fromScale) * toScale
 }
 
 // ---------- 학과 ----------

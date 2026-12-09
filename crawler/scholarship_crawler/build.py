@@ -10,6 +10,7 @@ from __future__ import annotations                          # 3.9에서도 "str 
 import argparse
 import hashlib
 import json
+import re
 import shutil
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -37,6 +38,36 @@ def make_id(source_url: str, name: str) -> str:
 def _norm(text: Optional[str]) -> str:
     """중복 판정용 정규화: 공백 차이로 같은 장학금이 둘로 갈리지 않게 한다."""
     return "".join((text or "").split()).lower()
+
+
+_MD_LINK = re.compile(r"\[[^\]]*\]\(\s*<?([^)\s>]+)>?\s*\)")      # "[텍스트](주소)" 마크다운 링크
+_HAS_SCHEME = re.compile(r"^https?://", re.IGNORECASE)
+
+
+def clean_apply_url(value: Optional[str]) -> Optional[str]:
+    """추출기가 적은 신청 주소를 앱이 바로 열 수 있는 주소로 다듬는다.
+
+    - "[텍스트](주소)" 형태면 괄호 안 주소만 남긴다 (모델이 마크다운으로 답하는 경우).
+    - "http"가 없으면(예: "www.kosaf.go.kr") "https://"를 붙인다. 앱은 이 값을 외부 브라우저로
+      그대로 여는데, 스킴이 없으면 안드로이드가 주소로 인식하지 못한다.
+    - 그래도 주소처럼 보이지 않으면(공백이 있거나 점이 없음, 예: "학교 홈페이지") None으로 둔다.
+      그러면 앱이 원문 공지(source_url)를 열어 주므로 잘못된 주소로 보내는 것보다 낫다.
+    """
+    if not value:
+        return None
+    url = value.strip()
+    m = _MD_LINK.search(url)
+    if m:
+        url = m.group(1)
+    url = url.strip().strip("<>\"'")
+    if not url:
+        return None
+    if not _HAS_SCHEME.match(url):
+        url = "https://" + url.lstrip("/")
+    host = url.split("://", 1)[1].split("/", 1)[0]
+    if any(c.isspace() for c in url) or "." not in host:
+        return None
+    return url
 
 
 def _parse_day(value: Optional[str]) -> Optional[date]:
@@ -71,7 +102,7 @@ def load_extracted(data_dir: Path) -> List[dict]:
                 "organizer": (s.get("organizer") or "").strip(),
                 "apply_start": s.get("apply_start"),
                 "apply_end": s.get("apply_end"),
-                "apply_url": s.get("apply_url"),
+                "apply_url": clean_apply_url(s.get("apply_url")),
                 "source_url": source_url,
                 "source": ext.get("source"),
                 "post_title": ext.get("title"),

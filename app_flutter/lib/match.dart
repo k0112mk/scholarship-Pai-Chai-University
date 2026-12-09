@@ -49,16 +49,17 @@ MatchResult evaluate(Post post, Profile profile) {
     if (r == Judge.check) checks.add('재학 상태 조건 "$enr" 확인이 필요해요');
   }
 
-  // 4. 학점: 만점이 다르면 비율로 바꿔 비교한다 (3.5/4.5 ≒ 3.34/4.3).
+  // 4. 학점: 공고 만점(4.5·4.3·100 등 어떤 값이든)과 학생 만점이 다르면
+  //    "학생 학점 / 학생 만점 × 공고 만점"으로 바꿔 비교한다 (예: 3.8/4.5 → 100점 만점 84.4점).
   final minGpa = req.minGpa;
   if (minGpa != null && minGpa > 0) {
-    final scale = req.gpaScale ?? profile.gpaScale; // 공고에 만점이 없으면 학생과 같은 만점으로 본다
-    // 백분율(100점 만점)·등급 같은 기준은 평점 비율과 같지 않으므로 비교하지 않는다
-    if (minGpa > scale || ![4.0, 4.3, 4.5].contains(scale)) {
+    final scale = gpaScaleOf(minGpa, req.gpaScale);
+    if (scale == null) {
+      // 만점이 0·음수이거나 최소 학점이 만점보다 큰 경우: 추출이 잘못됐을 수 있어 미달로 숨기지 않는다
       checks.add('학점 조건(${fmtNum(minGpa)})의 기준을 공고에서 확인해 주세요');
     } else if (profile.gpa == null) {
-      checks.add('최소 학점 ${fmtNum(minGpa)} 조건이 있어요 — 프로필에 학점을 입력하면 판정할 수 있어요');
-    } else if (profile.gpa! / profile.gpaScale + 1e-9 < minGpa / scale) {
+      checks.add('최소 학점 ${fmtNum(minGpa)}(${fmtNum(scale)} 만점) 조건이 있어요 — 프로필에 학점을 입력하면 판정할 수 있어요');
+    } else if (convertGpa(profile.gpa!, profile.gpaScale, scale) + 1e-9 < minGpa) {
       fails.add('최소 학점이 ${fmtNum(minGpa)}(${fmtNum(scale)} 만점)이에요');
     }
   }
@@ -236,3 +237,16 @@ Judge judgeResidence(String cond, Profile profile) {
   if (profile.sigungu.isEmpty) return Judge.check; // 시·군·구까지 봐야 하는데 학생이 시·도만 넣음
   return sameSido.any((p) => p.sigungu == profile.sigungu) ? Judge.ok : Judge.fail;
 }
+
+// ---------- 학점 ----------
+/// 공고의 학점 만점. 비교할 수 없으면(애매하면) null → 호출 쪽에서 "확인 필요".
+/// gpa_scale이 있으면 그 값(4.5·4.3·100 등), 없으면 min_gpa가 5 이하면 4.5, 5 초과면 100.
+double? gpaScaleOf(double minGpa, double? gpaScale) {
+  final scale = gpaScale ?? (minGpa <= 5 ? 4.5 : 100.0);
+  if (!scale.isFinite || scale <= 0 || minGpa > scale) return null;
+  return scale;
+}
+
+/// 학생 학점을 공고 만점 기준으로 바꾼다: 학생 학점 / 학생 만점 × 공고 만점
+double convertGpa(double gpa, double fromScale, double toScale) =>
+    fromScale == toScale ? gpa : gpa / fromScale * toScale;

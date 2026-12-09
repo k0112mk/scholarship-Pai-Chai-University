@@ -7,7 +7,7 @@ from datetime import datetime
 from pathlib import Path
 
 from scholarship_crawler import pipeline
-from scholarship_crawler.build import KST, build, make_id, write_outputs
+from scholarship_crawler.build import KST, build, clean_apply_url, make_id, write_outputs
 
 NOW = datetime(2026, 11, 28, 18, 5, tzinfo=KST)
 
@@ -146,3 +146,29 @@ def test_release_for_retry(tmp_path):
     seen.write_text(json.dumps({"pcu": {"7": "t", "8": "t"}}), encoding="utf-8")
     pipeline.release_for_retry(tmp_path, pending)                                        # 한도에 닿으면 포기 (본 글로 둠)
     assert "7" in json.loads(seen.read_text(encoding="utf-8"))["pcu"]
+
+
+def test_clean_apply_url():
+    # 마크다운 링크는 괄호 안 주소만
+    assert clean_apply_url("[한국장학재단](https://www.kosaf.go.kr)") == "https://www.kosaf.go.kr"
+    assert clean_apply_url("[신청](www.rhof.or.kr/apply)") == "https://www.rhof.or.kr/apply"
+    # http가 없으면 https:// 를 붙인다
+    assert clean_apply_url("www.rhof.or.kr") == "https://www.rhof.or.kr"
+    assert clean_apply_url("  forms.gle/abc ") == "https://forms.gle/abc"
+    # 이미 주소면 그대로 (http도 유지)
+    assert clean_apply_url("http://www.kosaf.go.kr") == "http://www.kosaf.go.kr"
+    assert clean_apply_url("HTTPS://Example.com/a") == "HTTPS://Example.com/a"
+    # 주소가 아니면 None → 앱이 원문 공지를 연다
+    assert clean_apply_url(None) is None
+    assert clean_apply_url("") is None
+    assert clean_apply_url("학교 홈페이지") is None
+    assert clean_apply_url("방문 제출") is None
+
+
+def test_build_cleans_apply_url(tmp_path):
+    data = tmp_path / "data"
+    write_ext(data, "1", [sch(name="가", apply_url="www.rhof.or.kr"),
+                          sch(name="나", apply_url="[재단](https://a.or.kr/x)")])
+    posts = {p["name"]: p for p in build(data, now=NOW)["posts"]}
+    assert posts["가"]["apply_url"] == "https://www.rhof.or.kr"
+    assert posts["나"]["apply_url"] == "https://a.or.kr/x"
