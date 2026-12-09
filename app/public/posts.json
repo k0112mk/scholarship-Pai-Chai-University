@@ -1,76 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-11-29T01:18:16+09:00",
+ "generated_at": "2026-12-10T01:48:13+09:00",
  "posts": [
-  {
-   "id": "aac431356c",
-   "status": "정상",
-   "issues": [],
-   "name": "2026-2학기 국가근로장학금 2차 추가 선발",
-   "organizer": "배재대학교",
-   "apply_start": "2026-10-28",
-   "apply_end": "2026-10-30",
-   "apply_url": "https://forms.gle/aYuaEpFgv33YKjuQA",
-   "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1890219143?mno=&pageIndex=1&searchCondition=&searchKeyword=",
-   "source": "pcu",
-   "post_title": "2026-2학기 국가근로장학금 장학생 추가 선발(2차) 신청 안내",
-   "posted_at": "2026-10-28",
-   "amount": "교내시급 10,320원, 교외시급 12,790원",
-   "documents": [],
-   "requirements": {
-    "grades": null,
-    "min_gpa": 1.91,
-    "gpa_scale": 4.5,
-    "max_income_level": 9,
-    "departments": null,
-    "enrollment": "정규학기 등록자",
-    "residence": null,
-    "free_text": "2026-2학기 국가근로장학사업 1차 신청자, 배재대학교 장학금 지급 규정에 결격사유가 없는자"
-   },
-   "deleted": false,
-   "updated_at": "2026-11-29T00:53:25+09:00"
-  },
-  {
-   "id": "f52b377866",
-   "status": "정상",
-   "issues": [],
-   "name": "2026년도 하반기 강화군 대학생 등록금 지원 사업",
-   "organizer": "강화군",
-   "apply_start": "2026-10-26",
-   "apply_end": "2026-11-09",
-   "apply_url": null,
-   "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1888285937?mno=&pageIndex=1&searchCondition=&searchKeyword=",
-   "source": "pcu",
-   "post_title": "[강화군] 2026년도 하반기 강화군 대학생 등록금 지원사업 안내",
-   "posted_at": "2026-10-27",
-   "amount": "학기별 최대 100만원(연 200만원 한도)",
-   "documents": [
-    "강화군 대학생 등록금 지원신청서",
-    "본인 주민등록 초본",
-    "보호자 주민등록 초본",
-    "가족관계증명서(상세)",
-    "성적증명서",
-    "대학교 재학증명서",
-    "등록금 납입증명서",
-    "국가장학금 신청증명서",
-    "국가장학금 미신청 사유서",
-    "학자금 지원구간 통지서",
-    "등록금 지급(미지급) 확인서",
-    "학생 또는 보호자 통장 사본"
-   ],
-   "requirements": {
-    "grades": null,
-    "min_gpa": 60.0,
-    "gpa_scale": null,
-    "max_income_level": 8,
-    "departments": null,
-    "enrollment": "재학생(신입생, 편입생, 재입학생 포함)",
-    "residence": "강화군 출신 만30세 미만 대학생으로 공고일 기준 3년 이상 계속하여 강화군에 주민등록이 되어 있거나, 강화군 내 중학교 또는 고등학교 3년 재학 후 졸업한 사람",
-    "free_text": "만 30세 미만 대학생(1997년 1월 1일 이후 출생자)"
-   },
-   "deleted": false,
-   "updated_at": "2026-11-29T00:53:25+09:00"
-  },
   {
    "id": "99d6260f36",
    "status": "정상",
@@ -157,7 +88,7 @@
    "organizer": "대산농촌재단",
    "apply_start": null,
    "apply_end": "2026-11-11",
-   "apply_url": "www.dsa.or.kr",
+   "apply_url": "https://www.dsa.or.kr",
    "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1828015397?mno=&pageIndex=1&searchCondition=&searchKeyword=",
    "source": "pcu",
    "post_title": "[대산농촌재단] 2027 대산농촌재단 장학생 선발 안내",
@@ -186,7 +117,63 @@
     "free_text": "졸업 후 농업계에 종사하며 농업리더로 성장하겠다는 투철한 의지와 실천 계획을 세운 학생, 영농기반이 있는 영농희망자 및 농학계열 재학생 우대"
    },
    "deleted": false,
-   "updated_at": "2026-11-29T00:53:25+09:00"
+   "updated_at": "2026-12-10T01:48:13+09:00"
+  },
+  {
+   "id": "21daa3e0aa",
+   "status": "정상",
+   "issues": [],
+   "name": "푸른등대 기부장학금(2차) - KOSAF기부펀드 일상회복",
+   "organizer": "한국장학재단",
+   "apply_start": "2026-10-22",
+   "apply_end": "2026-11-12",
+   "apply_url": "https://www.kosaf.go.kr",
+   "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1872251699?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+   "source": "pcu",
+   "post_title": "[한국장학재단] 2026년 2학기 푸른등대 기부장학금(2차) 신규장학생 선발 안내",
+   "posted_at": "2026-10-22",
+   "amount": "1인 당 생활비 장학금 200만 원",
+   "documents": [],
+   "requirements": {
+    "grades": null,
+    "min_gpa": null,
+    "gpa_scale": null,
+    "max_income_level": null,
+    "departments": null,
+    "enrollment": "대한민국 국적의 국내 대학교 재학생",
+    "residence": null,
+    "free_text": "2023년 이후 고립·은둔 프로그램 수료자"
+   },
+   "deleted": false,
+   "updated_at": "2026-12-10T01:48:13+09:00"
+  },
+  {
+   "id": "a328f50582",
+   "status": "정상",
+   "issues": [],
+   "name": "푸른등대 기부장학금(2차) - KOSAF기부펀드 지역 1차 산업",
+   "organizer": "한국장학재단",
+   "apply_start": "2026-10-22",
+   "apply_end": "2026-11-12",
+   "apply_url": "https://www.kosaf.go.kr",
+   "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1872251699?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+   "source": "pcu",
+   "post_title": "[한국장학재단] 2026년 2학기 푸른등대 기부장학금(2차) 신규장학생 선발 안내",
+   "posted_at": "2026-10-22",
+   "amount": "1인 당 생활비 장학금 200만 원",
+   "documents": [],
+   "requirements": {
+    "grades": null,
+    "min_gpa": null,
+    "gpa_scale": null,
+    "max_income_level": null,
+    "departments": null,
+    "enrollment": "대한민국 국적의 국내 대학교 재학생",
+    "residence": null,
+    "free_text": "지방 소재 대학교 재학생, 농업, 수산업, 축산업, 산림업 관련 학과 전공자"
+   },
+   "deleted": false,
+   "updated_at": "2026-12-10T01:48:13+09:00"
   },
   {
    "id": "b95fe6567a",
@@ -686,7 +673,7 @@
    "organizer": "한국농어촌희망재단",
    "apply_start": "2026-12-01",
    "apply_end": "2027-01-05",
-   "apply_url": "www.rhof.or.kr",
+   "apply_url": "https://www.rhof.or.kr",
    "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1972437257?mno=&pageIndex=1&searchCondition=&searchKeyword=",
    "source": "pcu",
    "post_title": "[한국농어촌희망재단] 2027-1학기 농림축산식품부 청년창업농장학생 선발 안내",
@@ -710,7 +697,7 @@
     "free_text": "대한민국 국적자, 사업 시행연도 기준 만 40세 미만, 직전학기 12학점 이상 이수"
    },
    "deleted": false,
-   "updated_at": "2026-11-29T00:53:25+09:00"
+   "updated_at": "2026-12-10T01:48:13+09:00"
   },
   {
    "id": "96728ec8c4",
@@ -739,6 +726,37 @@
    },
    "deleted": false,
    "updated_at": "2026-11-29T00:53:25+09:00"
+  },
+  {
+   "id": "cf350bb238",
+   "status": "정상",
+   "issues": [],
+   "name": "2027-1학기 국가장학금 1차",
+   "organizer": "한국장학재단",
+   "apply_start": "2026-11-24",
+   "apply_end": "2027-01-07",
+   "apply_url": "http://www.kosaf.go.kr",
+   "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/1947987887?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+   "source": "pcu",
+   "post_title": "[한국장학재단] 2027-1학기 국가장학금 1차 신청 안내(11.24.~1.7.) ★라구간(9구간) 수혜가능★",
+   "posted_at": "2026-11-18",
+   "amount": null,
+   "documents": [
+    "서류제출(대상자에 한함)",
+    "가구원 동의"
+   ],
+   "requirements": {
+    "grades": null,
+    "min_gpa": 2.75,
+    "gpa_scale": 4.5,
+    "max_income_level": 9,
+    "departments": null,
+    "enrollment": "재학생, 신입생, 복학생, 편입생, 재입학생 등",
+    "residence": null,
+    "free_text": "직전학기 12학점 이상 이수"
+   },
+   "deleted": false,
+   "updated_at": "2026-11-30T00:15:49+09:00"
   }
  ]
 }
