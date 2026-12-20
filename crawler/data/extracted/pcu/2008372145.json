@@ -1,0 +1,18 @@
+{
+  "source": "pcu",
+  "post_id": "2008372145",
+  "title": "교내장학금 서류 제출 방법 변경 안내",
+  "posted_at": "2026-12-09",
+  "source_url": "https://www.pcu.ac.kr/kor/article/scholarship/2008372145?mno=&pageIndex=1&searchCondition=&searchKeyword=",
+  "pinned": true,
+  "inputs": [
+    {
+      "name": "본문",
+      "as": "text"
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "extracted_at": "2026-12-20T15:01:09+00:00",
+  "is_application_notice": false,
+  "scholarships": []
+}
